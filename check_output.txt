@@ -1,0 +1,10 @@
+field: fixed-set sizes {1: 15, 2: 49} middle commutator checks 4096
+sparse: 64 partial transposes, 16777216 entries; all reverse abs-PTs are permutations
+defective two-limb control: reversed row sum 2 (not 1)
+Bell transform: d 2 verified 4 characters
+Bell transform: d 4 verified 16 characters
+Bell transform: d 8 verified 64 characters
+Bell transform: d 16 verified 256 characters
+rate: 32k and 40k block margins verified, 31k control rejected
+design 1 32 weight 9/4294967296 digest 4552400010fdf1319f35afd2f1746d332b5844f5a8e66b880ed7b7afc6e6d11e
+design 2 5 weight 195/16 digest 24b9b94bc6a54c8b8c0b860d74c2dadcbb90eaace3007b205e533febc0e88724
